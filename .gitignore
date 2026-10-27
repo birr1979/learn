@@ -1,0 +1,22 @@
+# deps
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+# build output
+dist/
+build/
+.next/
+# env & secrets (never commit)
+.env
+.env.*
+*.key
+*.pem
+# local data / docker volumes
+data/
+*.sqlite
+*.log
+# os / editor
+.DS_Store
+Thumbs.db
