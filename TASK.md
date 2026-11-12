@@ -15,5 +15,6 @@ Repo seeded with `README.md` + `.gitignore` on `develop`. Nothing to run yet.
 - [ ] Point at the shared MariaDB/Redis (own DB/namespace).
 
 ## Notes
+- **2026-11-12:** repo moved to `github.com/birr1979/learn` (Oryxun copy no longer tracked).
 - Overall multi-app plan, VPS capacity and GitHub-access details: see the `oryxun-multiapp-workspace` memory and YeneMuya's `AGENTS.md`.
 - Migrate to its own server once stable.
