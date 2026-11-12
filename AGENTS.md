@@ -19,7 +19,8 @@ Only `README.md` + `.gitignore` exist. **The stack is not chosen yet** — it wi
 - **Once stable and tested, migrate this app to its own server** (separate repo makes that trivial — the whole reason we didn't use branches).
 
 ## Access & repo
-- GitHub: `git@github.com:Oryxun/learn.git` (private, default branch `develop`). From this PC, access uses the account key `~/.ssh/id_ed25519_oryxun_github`, set repo-locally as `core.sshCommand`. `gh` CLI is installed + authed as `Oryxun` (`"C:\Program Files\GitHub CLI\gh.exe"`).
+- GitHub: **`birr1979/learn`** (`https://github.com/birr1979/learn`, default branch `develop`). Moved off `Oryxun/learn` on 2026-11-12 — the Oryxun repo is no longer tracked.
+- From this PC, `origin` = `github-birr1979:birr1979/learn.git`; the `github-birr1979` host alias in `~/.ssh/config` uses the **deploy key** `~/.ssh/id_ed25519_birr1979_github` (write access, this repo only). `gh` CLI is authed as `Oryxun`, so it **can't** manage this repo — use the GitHub web UI or re-auth `gh`.
 - **Never hardcode IPs, passwords, or keys.** Secrets go in `.env` (gitignored) / the server's secret store — never the repo.
 
 ## Branch model

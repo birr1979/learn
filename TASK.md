@@ -1,6 +1,6 @@
 # TASK.md — learn
 
-Living snapshot. Update as things move. _As of 2026-10-26._
+Living snapshot. Update as things move. _As of 2026-11-12._
 
 ## 🎯 Status: scaffold only — not built yet
 Repo seeded with `README.md` + `.gitignore` on `develop`. Nothing to run yet.

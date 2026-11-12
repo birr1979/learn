@@ -16,7 +16,7 @@ Read **`AGENTS.md`** and **`TASK.md`** (repo root). This app is **early-stage** 
 ## Rules
 - Keep it **lightweight** (the shared YeneMuya VPS is RAM-tight); offload video to object storage/CDN, not the app box. One small container, shares the reverse proxy + DB/Redis with the other small apps; migrate to its own server once stable.
 - **Commits:** author *Birhanu Sendek* `<info@oryxunglobal.com>`, **no Co-Authored-By line**. LF endings.
-- **No secrets in the repo** — `.env` (gitignored) or the server's secret store. GitHub access from this PC uses `~/.ssh/id_ed25519_oryxun_github` (repo-local `core.sshCommand`); `gh` is authed as `Oryxun`.
+- **No secrets in the repo** — `.env` (gitignored) or the server's secret store. Repo is `birr1979/learn`; push via the `github-birr1979` SSH alias (deploy key `~/.ssh/id_ed25519_birr1979_github`). `gh` is authed as `Oryxun`, not birr1979.
 - Branch `develop` for now; add a prod/main branch at go-live.
 
 ## Reporting
