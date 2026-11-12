@@ -20,12 +20,13 @@ Only `README.md` + `.gitignore` exist. **The stack is not chosen yet** — it wi
 
 ## Access & repo
 - GitHub: **`birr1979/learn`** (`https://github.com/birr1979/learn`, default branch `develop`). Moved off `Oryxun/learn` on 2026-11-12 — the Oryxun repo is no longer tracked.
-- From this PC, `origin` = `github-birr1979:birr1979/learn.git`; the `github-birr1979` host alias in `~/.ssh/config` uses the **deploy key** `~/.ssh/id_ed25519_birr1979_github` (write access, this repo only). `gh` CLI is authed as `Oryxun`, so it **can't** manage this repo — use the GitHub web UI or re-auth `gh`.
+- From this PC, `origin` = `github-birr1979:birr1979/learn.git`; the `github-birr1979` host alias in `~/.ssh/config` uses the **deploy key** `~/.ssh/id_ed25519_birr1979_github` (write access, this repo only). `gh` CLI is **not installed** on this PC — manage repo settings in the GitHub web UI.
+- Old `Oryxun/learn` repo: archived (read-only), not used.
 - **Never hardcode IPs, passwords, or keys.** Secrets go in `.env` (gitignored) / the server's secret store — never the repo.
 
 ## Branch model
 - **`develop`** (dev). Add a `prod`/`main` branch when the app goes live; keep it simple while small.
 
 ## Coding standards
-- **Commits:** author *Birhanu Sendek* `<info@oryxunglobal.com>`, **no "Co-Authored-By" line** (owner preference).
+- **Commits:** author *Birhanu Sendek* `<info@oryxunglobal.com>` (set in repo-local git config), **no "Co-Authored-By" line** (owner preference).
 - LF line endings (`core.autocrlf = false`). Keep it small and dependency-light.
