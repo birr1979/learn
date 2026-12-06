@@ -1,11 +1,10 @@
-# Publishes the static website in web/ to GitHub Pages on every push to develop.
-# One-time setup: repo must be public (free plan), then Settings -> Pages -> Source: "GitHub Actions".
+# Publishes the static website in web/ to GitHub Pages.
+# MANUAL ONLY for now: the repo is private (owner decision) and Pages on a private repo needs GitHub Pro.
+# To enable later: make the repo public or get Pro, Settings -> Pages -> Source "GitHub Actions",
+# then add back:  push: { branches: [develop], paths: ["web/**"] }
 name: Deploy website to GitHub Pages
 
 on:
-  push:
-    branches: [develop]
-    paths: ["web/**", ".github/workflows/pages.yml"]
   workflow_dispatch:
 
 permissions:
