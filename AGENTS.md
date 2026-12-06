@@ -28,5 +28,5 @@ Only `README.md` + `.gitignore` exist. **The stack is not chosen yet** — it wi
 - **`develop`** (dev). Add a `prod`/`main` branch when the app goes live; keep it simple while small.
 
 ## Coding standards
-- **Commits:** author *Birhanu Sendek* `<info@oryxunglobal.com>` (set in repo-local git config), **no "Co-Authored-By" line** (owner preference).
+- **Commits:** author *Birhanu Sendek* `<birr.mp6@gmail.com>` (set in repo-local git config), **no "Co-Authored-By" line** (owner preference).
 - LF line endings (`core.autocrlf = false`). Keep it small and dependency-light.
