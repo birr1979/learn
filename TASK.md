@@ -6,7 +6,8 @@ Living snapshot. Update as things move. _As of 2026-12-06._
 Repo seeded with `README.md` + `.gitignore` on `develop`. Nothing to run yet. Business plan draft received (local `docs/`, not committed).
 
 ## ❓ Open decisions (owner)
-- [ ] **LMS platform:** Moodle (plan) vs Frappe Learning vs custom — see recommendation in the 2026-12-06 session.
+- [ ] **LMS platform:** owner's main goal is **training for businesses, tailored to each client's needs** (B2B). Recommended: **IOMAD** (free multi-company edition of Moodle: one "company" per client, client managers, seat licences, per-client branding/reports). Alternatives: plain Moodle, custom build.
+- [ ] Businesses only, or individual students too?
 - [ ] **Repo public or private?** Public = free GitHub Pages preview; private = Pages needs GitHub Pro.
 - [ ] **Departments:** plan lists trades courses but the sitemap lists Computer Science / AI / IT / Business Tech — which?
 - [ ] **Slogan:** "Learn Skills. Build and Fix Stuff…" vs "Learn Skills. Build Technology…".
