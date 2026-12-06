@@ -14,12 +14,12 @@ The website and online campus for **MUYA Online Technical Institute** — an Eth
 - **`web/`** — static public website: plain HTML + CSS + one vanilla JS file, **no build step, no dependencies**. Pages: `index`, `business` (training for business + request form), `courses` (catalog with school filters), `admissions` (FAQ + interest form), `about`, `instructors` (teach with MUYA), `verify` (certificate check — placeholder until the LMS issues certificates), `contact`, `404`.
 - Header, footer, the **school/course list** and form handling live in `web/assets/js/site.js` (`SCHOOLS` array, `CONTACT_EMAIL`). Edit courses there, not in the HTML. Styles: `web/assets/css/site.css` (brand colours as CSS variables).
 - Forms have **no backend yet**: they open the visitor's email app (mailto) addressed to `CONTACT_EMAIL`. Replace with a real form handler once there's a server or mailbox.
-- Deploy: repo stays **private** (owner, 2026-12-06), so no GitHub Pages for now. `.github/workflows/pages.yml` is **manual-only** and ready for when Pages is enabled. Owner views the site by cloning over SSH and opening `web/index.html` (works straight from disk, no server needed).
+- Deploy: repo is **public** (owner, 2026-12-06) so GitHub Pages is free. `.github/workflows/pages.yml` publishes `web/` to **https://birr1979.github.io/learn/** on every push to `develop` that touches `web/`. `web/index.html` also works opened straight from disk. **Public repo → never commit `docs/`, secrets, or private data.**
 - Preview locally: `cd web && python -m http.server 8000` → http://localhost:8000
 - **Platform plan** (follows the business plan, phased): static site now → **Moodle (IOMAD edition)** for the campus/portals on its own server (Moodle's DB: PostgreSQL) → a small **Node.js** service only for payment glue (e.g. Chapa → enrol in Moodle). Next.js only if the public site later needs dynamic pages.
 
 ## Hosting plan
-- **Now:** repo private; preview locally (open `web/index.html`). GitHub Pages later only if the repo goes public or GitHub Pro.
+- **Now:** public website on GitHub Pages: https://birr1979.github.io/learn/ (later `muyacourses.com`).
 - **Later:** the LMS/portals need a real server (logins, DB, payments). Its **own** server, not the YeneMuya VPS. Video goes to a video host/CDN (e.g. Cloudflare Stream), not the app server.
 
 ## Access & repo
