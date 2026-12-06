@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact & Support — MUYA Online Technical Institute</title>
+  <meta name="description" content="Contact MUYA Online Technical Institute for admissions, business training and student support.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main>
+    <section class="hero page-hero">
+      <div class="container">
+        <span class="eyebrow">Contact</span>
+        <h1>We're here to help.</h1>
+        <p class="lead">Questions about courses, business training or your account — send us a message and we'll reply within 24 hours.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container split" style="align-items:start">
+        <div class="card">
+          <form class="form" data-mail="Website enquiry">
+            <div class="form-row">
+              <div><label for="c-name">Name *</label><input id="c-name" name="name" required></div>
+              <div><label for="c-email">Email *</label><input id="c-email" name="email" type="email" required></div>
+            </div>
+            <div><label for="c-topic">Topic</label><select id="c-topic" name="topic"><option>Courses &amp; admissions</option><option>Business training</option><option>Payments</option><option>Certificates</option><option>Teaching at MUYA</option><option>Other</option></select></div>
+            <div><label for="c-msg">Message *</label><textarea id="c-msg" name="message" required></textarea></div>
+            <div><button class="btn btn-primary" type="submit">Send message</button></div>
+            <p class="form-note">Sending opens your email app with the details filled in.</p>
+          </form>
+          <div class="notice form-done hidden" style="margin-top:16px">Thank you — please press send in your email app.</div>
+        </div>
+        <div>
+          <div class="card" style="margin-bottom:16px"><span class="icon" data-icon="globe"></span><h3>Email</h3><p><a data-email href="#">email</a></p></div>
+          <div class="card" style="margin-bottom:16px"><span class="icon" data-icon="clock"></span><h3>Response time</h3><p class="muted">Within 24 hours.</p></div>
+          <div class="card"><span class="icon" data-icon="home"></span><h3>Headquarters</h3><p class="muted">Ethiopia — teaching online worldwide.</p></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script src="assets/js/site.js"></script>
+</body>
+</html>

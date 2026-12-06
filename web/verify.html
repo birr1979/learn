@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Verify a Certificate — MUYA Online Technical Institute</title>
+  <meta name="description" content="Check that a MUYA Online Technical Institute certificate is genuine.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main>
+    <section class="hero page-hero">
+      <div class="container">
+        <span class="eyebrow">Certificate verification</span>
+        <h1>Verify a MUYA certificate</h1>
+        <p class="lead">Every MUYA certificate has a unique ID and a QR code. Enter the ID — or scan the QR code — to confirm it was genuinely issued by MUYA.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container" style="max-width:640px">
+        <div class="card">
+          <form class="form" id="verify-form">
+            <div><label for="cert-id">Certificate ID</label><input id="cert-id" name="id" placeholder="e.g. MUYA-2027-000123" autocomplete="off"></div>
+            <div><button class="btn btn-navy" type="submit">Verify</button></div>
+          </form>
+          <div class="notice warn hidden" id="verify-result" role="status" style="margin-top:16px"></div>
+        </div>
+        <p class="muted small" style="margin-top:20px">A valid certificate shows the student's name, course, completion date and certificate ID. If details don't match, contact us.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script src="assets/js/site.js"></script>
+</body>
+</html>

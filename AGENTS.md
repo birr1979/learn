@@ -10,8 +10,13 @@ The website and online campus for **MUYA Online Technical Institute** — an Eth
 - Business plan (owner's draft, **not committed** — kept local in `docs/`, keep it out of git while the repo may go public): `docs/Muya Online Institue 1st draft business plan.pdf`.
 - Planned domain: **`muyacourses.com`** — **not registered yet**.
 
-## Status — SCAFFOLD (not built yet)
-Only `README.md` + `.gitignore` exist. **Stack not chosen yet** — the plan proposes Next.js + Moodle + PostgreSQL + Node; that is under review (see `TASK.md`). Record the decision here once made.
+## Status — public website built (2026-12-06); LMS not started
+- **`web/`** — static public website: plain HTML + CSS + one vanilla JS file, **no build step, no dependencies**. Pages: `index`, `business` (training for business + request form), `courses` (catalog with school filters), `admissions` (FAQ + interest form), `about`, `instructors` (teach with MUYA), `verify` (certificate check — placeholder until the LMS issues certificates), `contact`, `404`.
+- Header, footer, the **school/course list** and form handling live in `web/assets/js/site.js` (`SCHOOLS` array, `CONTACT_EMAIL`). Edit courses there, not in the HTML. Styles: `web/assets/css/site.css` (brand colours as CSS variables).
+- Forms have **no backend yet**: they open the visitor's email app (mailto) addressed to `CONTACT_EMAIL`. Replace with a real form handler once there's a server or mailbox.
+- Deploy: `.github/workflows/pages.yml` publishes `web/` to GitHub Pages on push to `develop`.
+- Preview locally: `cd web && python -m http.server 8000` → http://localhost:8000
+- **Platform plan** (follows the business plan, phased): static site now → **Moodle (IOMAD edition)** for the campus/portals on its own server (Moodle's DB: PostgreSQL) → a small **Node.js** service only for payment glue (e.g. Chapa → enrol in Moodle). Next.js only if the public site later needs dynamic pages.
 
 ## Hosting plan
 - **Now:** preview the static public website on **GitHub Pages** (free plan needs the repo public).

@@ -4,5 +4,6 @@ Website and online campus for MUYA Online Technical Institute: practical trade c
 
 - **Status:** scaffold — not built yet
 - **Domain:** muyacourses.com (planned, not registered)
-- **Stack:** TBD (see `AGENTS.md` / `TASK.md`)
+- **Website:** static HTML/CSS/JS in `web/` → GitHub Pages. Preview: `cd web && python -m http.server 8000`
+- **Campus (later):** Moodle (IOMAD) on its own server
 - **Branch model:** `develop` (dev) → promote later

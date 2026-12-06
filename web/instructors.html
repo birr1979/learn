@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Teach with MUYA — MUYA Online Technical Institute</title>
+  <meta name="description" content="Become an instructor at MUYA Online Technical Institute and teach your trade online.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main>
+    <section class="hero page-hero">
+      <div class="container">
+        <span class="eyebrow">Instructors</span>
+        <h1>Know a trade? Teach it with MUYA.</h1>
+        <p class="lead">We're recruiting experienced tradespeople and professionals to create and teach our first courses.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container split">
+        <div>
+          <h2>What we're looking for</h2>
+          <ul class="checks">
+            <li>Real work experience in one of our six schools</li>
+            <li>A recognized qualification or proven track record</li>
+            <li>Able to explain clearly in Amharic (English a plus)</li>
+            <li>Comfortable on camera — we help with filming and editing</li>
+          </ul>
+        </div>
+        <div class="card" style="background:var(--light)">
+          <h3>What you do</h3>
+          <p class="muted">Plan lessons, record videos, prepare materials and quizzes, answer student questions, and review assignments.</p>
+          <h3 style="margin-top:18px">What you get</h3>
+          <p class="muted">Paid course development, earnings from teaching, and an instructor profile on our website.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="apply">
+      <div class="container" style="max-width:820px">
+        <div class="section-head"><h2>Apply to teach</h2></div>
+        <div class="card">
+          <form class="form" data-mail="Instructor application">
+            <div class="form-row">
+              <div><label for="i-name">Full name *</label><input id="i-name" name="name" required></div>
+              <div><label for="i-email">Email *</label><input id="i-email" name="email" type="email" required></div>
+            </div>
+            <div class="form-row">
+              <div><label for="i-phone">Phone</label><input id="i-phone" name="phone" type="tel"></div>
+              <div><label for="i-years">Years of experience</label><input id="i-years" name="years" type="number" min="0"></div>
+            </div>
+            <div><label for="i-course">Course you could teach *</label><select id="i-course" name="course" data-courses required></select></div>
+            <div><label for="i-about">Your experience and qualifications *</label><textarea id="i-about" name="about" required></textarea></div>
+            <div><button class="btn btn-primary" type="submit">Send application</button></div>
+            <p class="form-note">Sending opens your email app with the details filled in.</p>
+          </form>
+          <div class="notice form-done hidden" style="margin-top:16px">Thank you — please press send in your email app.</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script src="assets/js/site.js"></script>
+</body>
+</html>

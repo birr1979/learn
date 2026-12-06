@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Training for Business — MUYA Online Technical Institute</title>
+  <meta name="description" content="Tailored online technical training for your staff, with manager dashboards, progress reports and certificates.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main>
+    <section class="hero page-hero">
+      <div class="container">
+        <span class="eyebrow">Training for business</span>
+        <h1>Training built around your team's work.</h1>
+        <p class="lead">Tell us the skills your staff need. We design an online program for your business, enrol your people, and give you a dashboard to follow every employee's progress.</p>
+        <div class="btn-row" style="margin-top:24px"><a class="btn btn-primary" href="#request">Request training</a></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">What you get</span>
+          <h2>Everything you need to upskill your team</h2>
+        </div>
+        <div class="grid grid-3">
+          <div class="card"><span class="icon" data-icon="target"></span><h3>Tailored programs</h3><p class="muted">We start from your needs — choose from our catalog or have us adapt and build modules for your equipment, products and procedures.</p></div>
+          <div class="card"><span class="icon" data-icon="briefcase"></span><h3>Your own company space</h3><p class="muted">Your staff learn in a private area for your business, with your logo and only the courses you choose.</p></div>
+          <div class="card"><span class="icon" data-icon="chart"></span><h3>Manager dashboard</h3><p class="muted">See who has started, who has finished, quiz and exam results, and download reports anytime.</p></div>
+          <div class="card"><span class="icon" data-icon="users"></span><h3>Pay per seat</h3><p class="muted">Buy the number of places you need and assign them to staff. Add more as your team grows.</p></div>
+          <div class="card"><span class="icon" data-icon="award"></span><h3>Certificates</h3><p class="muted">Each employee who completes gets a verifiable certificate with a QR code.</p></div>
+          <div class="card"><span class="icon" data-icon="video"></span><h3>Live sessions on request</h3><p class="muted">Add live online classes or Q&amp;A sessions with an instructor for your group.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head center">
+          <span class="eyebrow">How it works</span>
+          <h2>From request to trained team</h2>
+        </div>
+        <div class="steps">
+          <div class="step"><h3>Tell us your needs</h3><p class="muted">Send the form below — the skills, how many staff, and your timeline.</p></div>
+          <div class="step"><h3>Get a proposal</h3><p class="muted">We reply with a program outline, schedule and price per participant.</p></div>
+          <div class="step"><h3>Your team learns</h3><p class="muted">Staff learn online; you follow progress on your manager dashboard.</p></div>
+          <div class="step"><h3>Certified and reported</h3><p class="muted">Completion certificates for staff and a final report for you.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container split">
+        <div>
+          <span class="eyebrow">Who it's for</span>
+          <h2>Businesses and organizations of any size</h2>
+          <ul class="checks">
+            <li>Workshops, garages and repair businesses</li>
+            <li>Construction companies and contractors</li>
+            <li>Solar and electrical installers</li>
+            <li>Factories, hotels, bakeries and food businesses</li>
+            <li>Farms and agricultural cooperatives</li>
+            <li>NGOs and training programs for job seekers</li>
+          </ul>
+          <p class="muted" style="margin-top:16px">Also available: group enrollment for organizations sponsoring learners.</p>
+        </div>
+        <div class="card" style="background:var(--light)">
+          <h3>Payment for businesses</h3>
+          <p class="muted">Pay by bank transfer against an invoice. Local and international options available.</p>
+          <h3 style="margin-top:18px">Language</h3>
+          <p class="muted">Courses are taught in Amharic, with English being added.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="request">
+      <div class="container" style="max-width:820px">
+        <div class="section-head">
+          <span class="eyebrow">Request training</span>
+          <h2>Tell us what your team needs</h2>
+          <p class="muted">We'll reply with a proposal. No commitment.</p>
+        </div>
+        <div class="card">
+          <form class="form" data-mail="Business training request">
+            <div class="form-row">
+              <div><label for="b-company">Company / organization *</label><input id="b-company" name="company" required></div>
+              <div><label for="b-name">Your name *</label><input id="b-name" name="name" required></div>
+            </div>
+            <div class="form-row">
+              <div><label for="b-email">Email *</label><input id="b-email" name="email" type="email" required></div>
+              <div><label for="b-phone">Phone</label><input id="b-phone" name="phone" type="tel"></div>
+            </div>
+            <div class="form-row">
+              <div><label for="b-country">Country / city</label><input id="b-country" name="country"></div>
+              <div><label for="b-staff">Number of staff to train</label>
+                <select id="b-staff" name="staff"><option value="">Select…</option><option>1–10</option><option>11–25</option><option>26–50</option><option>51–100</option><option>100+</option></select></div>
+            </div>
+            <div><label for="b-area">Main training area</label><select id="b-area" name="area" data-courses></select></div>
+            <div><label for="b-needs">What do your staff need to learn? *</label><textarea id="b-needs" name="needs" required placeholder="e.g. Our 12 technicians need solar inverter installation and safety training before March."></textarea></div>
+            <div><label for="b-when">When do you want to start?</label><input id="b-when" name="when" placeholder="e.g. Next month"></div>
+            <div><button class="btn btn-primary" type="submit">Send request</button></div>
+            <p class="form-note">Sending opens your email app with the details filled in.</p>
+          </form>
+          <div class="notice form-done hidden" style="margin-top:16px">Thank you — please press send in your email app. We'll reply within 24 hours.</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script src="assets/js/site.js"></script>
+</body>
+</html>
