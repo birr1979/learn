@@ -1,20 +1,24 @@
-# TASK.md — learn
+# TASK.md — learn (MUYA Online Technical Institute)
 
-Living snapshot. Update as things move. _As of 2026-11-12._
+Living snapshot. Update as things move. _As of 2026-12-06._
 
 ## 🎯 Status: scaffold only — not built yet
-Repo seeded with `README.md` + `.gitignore` on `develop`. Nothing to run yet.
+Repo seeded with `README.md` + `.gitignore` on `develop`. Nothing to run yet. Business plan draft received (local `docs/`, not committed).
 
-## ⏭️ Next (first build session)
-- [ ] **Decide: reuse YeneMuya's Academy or build fresh** (see `AGENTS.md` — YeneMuya already has tracked video, lessons, quizzes, QR certificates).
-- [ ] **Decide the lightweight stack** and record it in `AGENTS.md`.
-- [ ] Build the MVP: video lessons + progress/skill tracking.
-- [ ] Plan video hosting (object storage / CDN, **not** the app box).
-- [ ] Add `Dockerfile` + `docker-compose.yml` (one light service).
-- [ ] Wire **`learn.yenemuya.com`** into the shared reverse proxy (wildcard DNS `*.yenemuya.com` + wildcard TLS) on the YeneMuya VPS.
-- [ ] Point at the shared MariaDB/Redis (own DB/namespace).
+## ❓ Open decisions (owner)
+- [ ] **LMS platform:** Moodle (plan) vs Frappe Learning vs custom — see recommendation in the 2026-12-06 session.
+- [ ] **Repo public or private?** Public = free GitHub Pages preview; private = Pages needs GitHub Pro.
+- [ ] **Departments:** plan lists trades courses but the sitemap lists Computer Science / AI / IT / Business Tech — which?
+- [ ] **Slogan:** "Learn Skills. Build and Fix Stuff…" vs "Learn Skills. Build Technology…".
+- [ ] Register **`muyacourses.com`**.
+
+## ⏭️ Next
+- [ ] Build the static public website (Home, About, Programs, Courses, Admissions, Instructors, Certificate verification placeholder, Contact) and publish it on GitHub Pages.
+- [ ] Set up the chosen LMS on its own server; video on a video host/CDN.
+- [ ] Payments: start with Chapa (confirm international cards); Telebirr for local.
+- [ ] Certificates with unique ID + QR → public verification page.
 
 ## Notes
-- **2026-11-12:** repo moved to `github.com/birr1979/learn` (Oryxun copy no longer tracked).
-- Overall multi-app plan, VPS capacity and GitHub-access details: see the `oryxun-multiapp-workspace` memory and YeneMuya's `AGENTS.md`.
-- Migrate to its own server once stable.
+- **2026-12-06:** owner: this project is **totally separate from YeneMuya** (no reuse, no shared server). Domain idea `muyacourses.com`.
+- **2026-11-12:** repo moved to `github.com/birr1979/learn`.
+- Don't use the plan's homepage photo (credited to economictimes.indiatimes.com) — needs own/licensed images.

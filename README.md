@@ -1,10 +1,8 @@
-# learn
+# learn — MUYA Online Technical Institute
 
-Lightweight training & lessons app (video + skills) — ORYXUN. Served at learn.yenemuya.com.
-
-Part of the ORYXUN small-apps set, hosted (for now) on the YeneMuya VPS and moved to its own server once stable.
+Website and online campus for MUYA Online Technical Institute: practical trade courses, 100% online, with video lessons, assessments and verifiable certificates.
 
 - **Status:** scaffold — not built yet
-- **Subdomain:** learn.yenemuya.com
-- **Stack:** lightweight (TBD)
+- **Domain:** muyacourses.com (planned, not registered)
+- **Stack:** TBD (see `AGENTS.md` / `TASK.md`)
 - **Branch model:** `develop` (dev) → promote later
