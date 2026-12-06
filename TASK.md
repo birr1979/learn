@@ -7,7 +7,7 @@ Repo seeded with `README.md` + `.gitignore` on `develop`. Nothing to run yet. Bu
 
 ## ❓ Open decisions (owner)
 - [ ] **LMS platform:** owner's main goal is **training for businesses, tailored to each client's needs** (B2B). Recommended: **IOMAD** (free multi-company edition of Moodle: one "company" per client, client managers, seat licences, per-client branding/reports). Alternatives: plain Moodle, custom build.
-- [ ] Businesses only, or individual students too?
+- [x] **Audience: both** businesses (tailored B2B training, main focus) **and** individual students (2026-12-06). In IOMAD, individuals sit in a public "company". Website should have two clear paths: "Training for Business" (request-training form → proposal) and "For Students" (course catalog → enrol).
 - [ ] **Repo public or private?** Public = free GitHub Pages preview; private = Pages needs GitHub Pro.
 - [ ] **Departments:** plan lists trades courses but the sitemap lists Computer Science / AI / IT / Business Tech — which?
 - [ ] **Slogan:** "Learn Skills. Build and Fix Stuff…" vs "Learn Skills. Build Technology…".
